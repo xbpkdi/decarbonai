@@ -1,3 +1,4 @@
+# DISABLED since 2026-12-21 (gh workflow disable); see docs/OPERATIONS.md.
 # Keeps the free Render demo API (and the Vercel site) warm so Demo Day judges
 # never hit a 30-60 s cold start. Exists for Demo Day (28 Nov 2026); disable or
 # remove it afterwards. Read-only GETs only: no secrets, no paid calls.
